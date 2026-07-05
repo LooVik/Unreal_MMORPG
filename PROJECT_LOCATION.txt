@@ -1,0 +1,10 @@
+D:\UnrealMMORPG\Unreal_MMORPG
+
+All game files live here on D: drive only.
+
+Open project:  Scripts\OpenProject.bat
+               or double-click Unreal_MMORPG.uproject in this folder
+
+Unreal Engine: D:\UE_5.8
+
+Cursor/VS Code: open THIS folder (D:\UnrealMMORPG\Unreal_MMORPG), not anything under C:\Users\...

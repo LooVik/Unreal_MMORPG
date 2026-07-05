@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!--
+  Copy to: %APPDATA%\Unreal Engine\UnrealBuildTool\BuildConfiguration.xml
+  Makes UE always generate VS Code project files instead of Visual Studio .sln
+-->
+<Configuration xmlns="https://www.unrealengine.com/BuildConfiguration">
+  <ProjectFileGenerator>
+    <Format>VisualStudioCode</Format>
+  </ProjectFileGenerator>
+</Configuration>
